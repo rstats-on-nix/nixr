@@ -1,4 +1,4 @@
-# nixr (staging copy)
+# nixr
 
 This directory is the staging source for the separate `rstats-on-nix/nixr` repository, extracted from `rix` so rix, rixpress, and rixflake can share the low-level Nix building blocks.
 
